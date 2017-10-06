@@ -11,7 +11,7 @@
 ###### Optional:
 - Dupont connector set
 - Panel mount RJ45,  USB-B and power socket
-
+***
 ### Step 1.1
 Remove the potentiometer caps and the t-bar handle.
 ### Step 1.2
