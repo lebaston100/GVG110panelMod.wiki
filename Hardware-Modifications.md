@@ -29,7 +29,7 @@ Replace R59 and R62 with a bridge.
 Replace R60 and R61 with a 12Ohm resistor(I only had 10Ohm when i did the modifications).
 [[https://github.com/lebaston100/GVG110panelMod/blob/master/Pictures/Picture1.jpg|alt=R relaced]]
 ### Step 3.3
-Swap the ground cable from the led panel board
+Swap the ground cable from the led panel board connector
 [[https://github.com/lebaston100/GVG110panelMod/blob/master/Pictures/Picture10.jpg|alt=Wire swapped]]
 ***
 ### Step 4.1
