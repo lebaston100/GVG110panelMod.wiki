@@ -1,1 +1,2 @@
-todo
+You need a websocket server that can handle the connection and data. For my example i use a python script that hosts  a websocket server for the panel to connect to and connects to the OBS Websocket plugin as a client.
+Todo: Example
