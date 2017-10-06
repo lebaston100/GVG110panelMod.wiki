@@ -59,6 +59,3 @@ And another wire from the power rail of the t-bar opamp to led panel connector
 [[https://github.com/lebaston100/GVG110panelMod/blob/master/Pictures/Picture5.jpg|alt=power line]]
 ***
 That's all the hardware modifications that are needed.
-
-Here is what my Arduino Mega with the cables looks like:(Ignore the yellow thing, that was some logic ic i was testing)
-[[https://github.com/lebaston100/GVG110panelMod/blob/master/Pictures/Picture12.jpg|alt=power cable]]
