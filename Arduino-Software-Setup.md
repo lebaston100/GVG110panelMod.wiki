@@ -1,1 +1,7 @@
-Todo
+- Install the [ArduinoHttpClient](https://github.com/arduino-libraries/ArduinoHttpClient) libary
+- Download or clone the repository and open "gvg110.ino" in the Arduino Software/gvg100 subfolder
+- In line 11, modify the MAC to match your shield
+- In line 30, replace the value with the ip adress of your websocket server
+- In line 31, replace the value with the port of your websocket server
+- In lines 32-35, setup the ip, dns, gateway and subnetmask of the ethernet shield
+- If you want to use DHCP, comment out line 87 and uncomment line 88
