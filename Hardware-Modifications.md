@@ -7,6 +7,7 @@
 - A small button
 - Soldering iron and a few other tools
 - A 3.3V voltage regulator([What i used](https://github.com/lebaston100/GVG110panelMod/blob/master/Fritzing/Vreg.fzz))
+- 5mm LEDs
 
 ###### Optional:
 - Dupont connector set
@@ -57,5 +58,9 @@ Connect a long wire from the 9V pin of the 7805 to the power input pin of the t-
 [[https://github.com/lebaston100/GVG110panelMod/blob/master/Pictures/Picture6.jpg|alt=power line]]
 And another wire from the power rail of the t-bar opamp to led panel connector
 [[https://github.com/lebaston100/GVG110panelMod/blob/master/Pictures/Picture5.jpg|alt=power line]]
+***
+### Step 8
+Remove the button caps and the 14V lamps that are inside the button. Cut the LED leads so they are about 5mm long and push the LED inside the button so the leads go where once the lamp pins were. The pins will bend out a little as the distance between the holes is not exactly the same size. You can test where ground is with a multimeter. Do that for Every. Single. Button on the board.
+
 ***
 That's all the hardware modifications that are needed.
